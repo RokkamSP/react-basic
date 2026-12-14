@@ -1,0 +1,136 @@
+.overlays-demo {
+  min-height: 260px;
+}
+
+.overlay-launchers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.overlay-launcher {
+  position: relative;
+  min-width: 220px;
+  display: grid;
+  justify-items: start;
+  gap: 11px;
+  padding: 18px;
+  border: 1px solid #dce3db;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.86);
+}
+
+.overlay-launcher p {
+  margin: 0;
+  color: #53625a;
+  font-size: 12px;
+}
+
+.overlay-primary,
+.overlay-secondary {
+  min-height: 38px;
+  padding: 0 14px;
+  border: 1px solid #187b56;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.overlay-primary {
+  color: #fff;
+  background: #187b56;
+}
+
+.overlay-secondary {
+  color: #176444;
+  background: #fff;
+}
+
+.overlay-primary:hover { background: #146747; }
+.overlay-secondary:hover { background: #edf4ee; }
+
+.demo-popover {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 8px);
+  left: 18px;
+  width: min(260px, calc(100vw - 56px));
+  padding: 15px;
+  border: 1px solid #dce3db;
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(23, 36, 31, 0.16);
+}
+
+.demo-popover strong {
+  color: #17241f;
+  font-size: 13px;
+}
+
+.demo-popover p {
+  margin: 8px 0 0;
+  color: #617067;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.dialog-backdrop {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(15, 25, 21, 0.54);
+}
+
+.demo-dialog {
+  width: min(100%, 440px);
+  padding: 24px;
+  border: 1px solid #dce3db;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgba(10, 20, 17, 0.28);
+}
+
+.dialog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dialog-heading h3 {
+  margin: 0;
+  color: #17241f;
+  font-size: 20px;
+}
+
+.dialog-heading button {
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 4px;
+  color: #53625a;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.demo-dialog > p {
+  margin: 18px 0 24px;
+  color: #53625a;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.demo-dialog :focus-visible,
+.overlays-demo :focus-visible {
+  outline: 3px solid #187b56;
+  outline-offset: 3px;
+}

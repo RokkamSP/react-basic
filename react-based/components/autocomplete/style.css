@@ -1,0 +1,131 @@
+.autocomplete-demo {
+  width: min(100%, 520px);
+}
+
+.demo-label {
+  display: block;
+  margin-bottom: 9px;
+  color: #33423a;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.autocomplete-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.autocomplete-field input {
+  width: 100%;
+  height: 48px;
+  padding: 0 44px 0 42px;
+  border: 1px solid #cbd6cc;
+  border-radius: 5px;
+  color: #17241f;
+  background: #fff;
+  font: inherit;
+}
+
+.autocomplete-field input:focus {
+  border-color: #187b56;
+  outline: 3px solid rgba(24, 123, 86, 0.14);
+}
+
+.search-glyph {
+  position: absolute;
+  left: 14px;
+  color: #74837a;
+  font-size: 22px;
+  pointer-events: none;
+}
+
+.loading-indicator {
+  position: absolute;
+  right: 15px;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #d5dfd7;
+  border-top-color: #187b56;
+  border-radius: 50%;
+  animation: spin 650ms linear infinite;
+}
+
+.autocomplete-results {
+  min-height: 12px;
+}
+
+.suggestion-list {
+  margin: 6px 0 0;
+  padding: 5px;
+  list-style: none;
+  border: 1px solid #dce3db;
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 0 10px 24px rgba(23, 36, 31, 0.08);
+}
+
+.suggestion-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px;
+  border: 0;
+  border-radius: 3px;
+  color: #17241f;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.suggestion-option:hover,
+.suggestion-option[aria-selected='true'] {
+  background: #edf4ee;
+}
+
+.person-avatar {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  flex: 0 0 34px;
+  place-items: center;
+  border-radius: 50%;
+  color: #176444;
+  background: #dcefe3;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.person-copy {
+  display: grid;
+  gap: 3px;
+  font-size: 13px;
+}
+
+.person-copy small {
+  color: #68776d;
+  font-size: 11px;
+}
+
+.autocomplete-message,
+.demo-footnote {
+  color: #68776d;
+  font-size: 12px;
+}
+
+.autocomplete-message {
+  margin: 12px 0;
+}
+
+.error-message {
+  color: #b64739;
+}
+
+.demo-footnote {
+  margin: 14px 0 0;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
